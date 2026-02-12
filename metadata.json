@@ -1,0 +1,5 @@
+{
+  "name": "Fira Mood",
+  "description": "An immersive, full-screen algorithmic art generator that transforms your emotions into living particle systems using Gemini AI. Enter how you feel to see the art adapt its color, motion, and complexity.",
+  "requestFramePermissions": []
+}
